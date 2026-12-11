@@ -1,0 +1,20 @@
+{
+  "name": "news_please",
+  "package": "news-please",
+  "version": "1.0.0",
+  "title": "مكتبة news_please للغة APL",
+  "description": "مكتبة newsplease للغة APL. كلمات عربية للغة APL تلف حزمة newsplease.",
+  "entry": "news_please_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "news-please"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "news_please"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-news_please"
+}
